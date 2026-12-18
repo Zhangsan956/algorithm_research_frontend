@@ -12,7 +12,14 @@
 
 ## 助教运行
 
-准备 **Node.js 22 LTS、Python 3.12**。在仓库根目录打开终端，第一次运行会下载 UI 和 Python 依赖。
+准备 **Node.js 22 LTS、Python 3.12**，然后获取 A059 提交分支。第一次运行会下载 UI 和 Python 依赖。
+
+```bash
+git clone --branch group_a059_submission --single-branch https://github.com/Zhangsan956/algorithm_research_frontend.git
+cd algorithm_research_frontend
+```
+
+也可以在 [A059 提交分支](https://github.com/Zhangsan956/algorithm_research_frontend/tree/group_a059_submission)选择 **Code → Download ZIP**。解压后从项目根目录开始。
 
 **终端一**启动 A059 后端：
 
